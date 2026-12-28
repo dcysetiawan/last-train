@@ -1,0 +1,16 @@
+{
+  "name": "last-train",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Last Train to Done, a focus timer that is also a night train",
+  "license": "MIT",
+  "homepage": "https://last-train.dcysetiawan.com",
+  "repository": "github:dcysetiawan/last-train",
+  "type": "module",
+  "scripts": {
+    "start": "serve site --listen 3000"
+  },
+  "devDependencies": {
+    "serve": "^14.2.8"
+  }
+}
